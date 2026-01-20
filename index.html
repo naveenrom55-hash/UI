@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Email Signature</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #000;
+        font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .signature {
+        width: 1000px;
+        height: 220px;
+        margin: 40px auto;
+        background: #000;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        padding: 30px 40px;
+        box-sizing: border-box;
+    }
+
+    /* LOGO */
+    .logo {
+        width: 200px;
+        display: flex;
+        align-items: center;
+    }
+
+    .logo img {
+        width: 170px;
+        object-fit: contain;
+    }
+
+    /* DIVIDER */
+    .divider {
+        width: 2px;
+        height: 130px;
+        background: #f5a623;
+        margin: 0 35px;
+    }
+
+    /* CENTER CONTENT */
+    .content {
+        flex: 1;
+    }
+
+    .name {
+        font-size: 34px;
+        font-weight: 300;
+        margin-bottom: 6px;
+    }
+
+    .title {
+        font-size: 16px;
+        letter-spacing: 1px;
+        margin-bottom: 28px;
+        color: #ddd;
+    }
+
+    .details {
+        font-size: 15px;
+        line-height: 1.8;
+        color: #ccc;
+    }
+
+    .details span {
+        margin-right: 20px;
+        display: inline-block;
+    }
+
+    /* GIF SECTION */
+    .gif-box {
+        width: 140px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 30px;
+    }
+
+    /* GOLD FRAME AROUND GIF */
+    .gif-frame {
+        padding: 10px;
+        border: 2px solid #f5a623;
+        border-radius: 6px;
+        box-shadow:
+            0 0 10px rgba(245, 166, 35, 0.6),
+            0 0 20px rgba(245, 166, 35, 0.4);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .gif-frame img {
+        width: 100px;
+        display: block;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="signature">
+
+    <!-- SIGNATURE LOGO -->
+    <div class="logo">
+        <img src="logo.png" alt="Embark Signature Logo">
+    </div>
+
+    <!-- DIVIDER -->
+    <div class="divider"></div>
+
+    <!-- DETAILS -->
+    <div class="content">
+        <div class="name">Aravind Maiya</div>
+        <div class="title">CEO &amp; Co-Founder</div>
+
+        <div class="details">
+            <span>📞 +91 9980979468</span>
+            <span>🌐 www.embarkgrp.com</span><br>
+            🏢 Embassy One – 14th Floor, Pinnacle Tower, 8, Bellary Road,  
+            Ganganagar, Bangalore, Karnataka – 560032
+        </div>
+    </div>
+
+    <!-- GIF WITH GOLD FRAME -->
+    <div class="gif-box">
+        <div class="gif-frame">
+            <img src="from.gif" alt="From Animation">
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
